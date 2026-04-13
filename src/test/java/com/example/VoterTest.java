@@ -28,7 +28,7 @@ public class VoterTest {
 
     @Test
     public void testInvalidId() {
-        Voter v = new Voter("Sara", 22, "Indian", "V104", false);
+        Voter v = new Voter("Satwik", 22, "Indian", "V104", false);
         String result = v.checkEligibility();
         assertTrue(result.contains("Invalid ID"));
     }
